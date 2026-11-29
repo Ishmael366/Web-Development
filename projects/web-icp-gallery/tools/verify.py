@@ -2,7 +2,7 @@ import subprocess,re
 
 def call(name,method,args='()',identity=None):
  command=['dfx']+(['--identity',identity] if identity else [])+['canister','--network','local','call',name,method,args]
- return subprocess.check_output(command,text=True).strip()
+ return subprocess.check_output(command,text=True).strip().replace('_','')
 def assert_true(value):
  if 'true' not in value:raise AssertionError(value)
 def assert_false(value):
