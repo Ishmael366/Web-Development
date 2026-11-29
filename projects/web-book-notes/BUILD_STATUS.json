@@ -2,8 +2,9 @@
   "id": "web-book-notes",
   "title": "Reading Room",
   "model_validation_passed": true,
-  "postgres_integration_verified": false,
+  "postgres_integration_verified": true,
   "express_integration_verified": false,
   "source_folder": "projects/web-book-notes",
-  "course_complete": false
+  "course_complete": false,
+  "verification_run": "https://github.com/Ishmael366/Web-Development/actions/runs/46317055383"
 }
