@@ -1,0 +1,9 @@
+{
+  "id": "web-secret-window",
+  "title": "Whisper Window",
+  "description": "An Express and EJS interface to the public Secrets API, using Axios on the server. A refresh retrieves an actual anonymous secret with request timeouts and error handling; the page escapes third-party text and does not invent a fallback response. This read-only client is separate from the account-based Quiet Confessions app.",
+  "status": "implementation_written",
+  "tests_passed": false,
+  "live_service_verified": false,
+  "source_folder": "projects/web-secret-window"
+}

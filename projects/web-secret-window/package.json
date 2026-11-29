@@ -1,0 +1,19 @@
+{
+  "name": "web-secret-window",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node app.mjs",
+    "test": "node --test test.mjs"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "ejs": "^3.1.10",
+    "axios": "^1.13.0",
+    "supertest": "^7.1.1"
+  }
+}

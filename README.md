@@ -27,6 +27,7 @@ Independent source folders with per-project run instructions and verification st
 - [QR Studio](projects/web-qr-code/) — [Run instructions](projects/web-qr-code/README.md)
 - [Small Signals](projects/web-react-emojipedia/) — [Run instructions](projects/web-react-emojipedia/README.md)
 - [Pocket Notes](projects/web-react-keeper/) — [Run instructions](projects/web-react-keeper/README.md)
+- [Whisper Window](projects/web-secret-window/) — [Run instructions](projects/web-secret-window/README.md)
 - [Quiet Confessions](projects/web-secrets/) — [Run instructions](projects/web-secrets/README.md)
 - [The Archive](projects/web-secrets-access/) — [Run instructions](projects/web-secrets-access/README.md)
 - [Sequence](projects/web-simon/) — [Run instructions](projects/web-simon/README.md)
