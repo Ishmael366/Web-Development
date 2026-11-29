@@ -1,5 +1,11 @@
 name: Check database project
-on: [push, workflow_dispatch]
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'projects/web-book-notes/*.mjs'
+      - 'projects/web-book-notes/*.sql'
+      - 'projects/web-book-notes/package.json'
 permissions:
   contents: read
 jobs:
