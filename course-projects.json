@@ -21,13 +21,9 @@
   {
     "id": "web-band-generator",
     "title": "After Hours",
-    "status": "implemented_request_and_persistence_checks_passed",
-    "express_adapter_verified": false,
-    "request_handler_tests_passed": true,
-    "persistence_tests_passed": null,
-    "network_server_verified": false,
-    "source_folder": "projects/web-band-generator",
-    "course_complete": false
+    "status": "ejs_implementation_written",
+    "tests_passed": false,
+    "source_folder": "projects/web-band-generator"
   },
   {
     "id": "web-birthday-invite",
@@ -183,6 +179,15 @@
     "course_complete": false
   },
   {
+    "id": "web-qr-code",
+    "title": "QR Studio",
+    "description": "A Node command-line QR generator with interactive prompts, URL validation, configurable error correction and a saved text companion. The generated PNG encodes the actual submitted HTTP(S) URL. Existing output files are preserved.",
+    "status": "implementation_written",
+    "tests_passed": false,
+    "live_service_verified": false,
+    "source_folder": "projects/web-qr-code"
+  },
+  {
     "id": "web-react-emojipedia",
     "title": "Small Signals",
     "status": "implemented_with_browser_checks",
@@ -201,6 +206,24 @@
     "browser_check_scope": "create, reload persistence, search, delete",
     "source_folder": "projects/web-react-keeper",
     "course_complete": false
+  },
+  {
+    "id": "web-secrets",
+    "title": "Quiet Confessions",
+    "description": "A PostgreSQL-backed anonymous confessions application with email/password registration, salted password hashes, server-side sessions, Google OpenID Connect sign-in, account-owned editing and deletion, and a public feed that omits account identities. Google credentials stay on the server; live Google consent requires your own configured app.",
+    "status": "implementation_written",
+    "tests_passed": false,
+    "live_service_verified": false,
+    "source_folder": "projects/web-secrets"
+  },
+  {
+    "id": "web-secrets-access",
+    "title": "The Archive",
+    "description": "An Express middleware exercise with a password-protected archive, server-side sessions, request validation, CSRF protection and rate-limited access attempts. This shared-password local exercise is separate from the full account-based Secrets application.",
+    "status": "implementation_written",
+    "tests_passed": false,
+    "live_service_verified": false,
+    "source_folder": "projects/web-secrets-access"
   },
   {
     "id": "web-simon",

@@ -1,0 +1,47 @@
+name: Node and account application completion checks
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/node-core-completion.yml'
+      - 'projects/web-qr-code/**'
+      - 'projects/web-secrets-access/**'
+      - 'projects/web-secrets/**'
+      - 'projects/web-band-generator/**'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_PASSWORD: fixture_only
+          POSTGRES_DB: completion_test
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd pg_isready
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 5
+    env:
+      DATABASE_URL: postgres://postgres:fixture_only@localhost:5432/completion_test
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install new project dependencies on the runner
+        run: |
+          npm --prefix projects/web-qr-code install --ignore-scripts --no-audit --no-fund
+          npm --prefix projects/web-secrets-access install --ignore-scripts --no-audit --no-fund
+          npm --prefix projects/web-secrets install --ignore-scripts --no-audit --no-fund
+          npm --prefix projects/web-band-generator install --ignore-scripts --no-audit --no-fund
+      - name: Check the new HTTP and database flows
+        run: |
+          npm --prefix projects/web-qr-code test
+          npm --prefix projects/web-secrets-access test
+          npm --prefix projects/web-secrets test
+          npm --prefix projects/web-band-generator test

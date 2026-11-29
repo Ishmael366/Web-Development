@@ -1,7 +1,3 @@
-// Optional course-framework adapter. The dependency-free server remains available.
-import express from 'express';
-import {createHandler} from './app.mjs';
-const app=express();app.disable('x-powered-by');
-const handler=await createHandler({file:new URL('./data/items.json',import.meta.url)});
-app.use((req,res,next)=>Promise.resolve(handler(req,res)).catch(next));
-app.listen(Number(process.env.PORT||3000),'127.0.0.1',()=>console.log('Open http://127.0.0.1:3000'));
+import express from 'express';import {fileURLToPath} from 'node:url';import {resolve} from 'node:path';import {generate} from './app.mjs';
+export function createApp(){const app=express();app.set('view engine','ejs');app.set('views',new URL('./views',import.meta.url).pathname);app.use(express.urlencoded({extended:false,limit:'8kb'}));app.get('/',(req,res)=>res.render('index',{name:null,error:null}));app.post('/',(req,res)=>{try{res.render('index',{name:generate(req.body.genre),error:null})}catch(error){res.status(400).render('index',{name:null,error:error.message})}});return app}
+if(process.argv[1]&&resolve(process.argv[1])===fileURLToPath(import.meta.url))createApp().listen(Number(process.env.PORT||3000),'127.0.0.1');

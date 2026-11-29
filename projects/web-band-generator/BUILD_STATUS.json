@@ -1,11 +1,7 @@
 {
   "id": "web-band-generator",
   "title": "After Hours",
-  "status": "implemented_request_and_persistence_checks_passed",
-  "express_adapter_verified": false,
-  "request_handler_tests_passed": true,
-  "persistence_tests_passed": null,
-  "network_server_verified": false,
-  "source_folder": "projects/web-band-generator",
-  "course_complete": false
+  "status": "ejs_implementation_written",
+  "tests_passed": false,
+  "source_folder": "projects/web-band-generator"
 }

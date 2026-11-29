@@ -15,3 +15,7 @@ Loopback-only server, bounded input, escaped HTML, generated IDs, serialized ato
 ## Verification
 
 See the batch results for actual HTTP and persistence checks. A successful dependency-free server test does not certify the Express integration or completion of the current course assignment.
+
+## EJS edition
+
+`npm install` then `npm run start:express` runs the same naming model through Express and EJS, with a shared header/footer, escaped dynamic values, GET/POST handlers and invalid-genre feedback. `npm test` verifies the real renderer.
