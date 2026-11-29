@@ -75,6 +75,16 @@
     "course_complete": false
   },
   {
+    "id": "web-dbank",
+    "title": "DBank",
+    "sdk": "0.24.3",
+    "backend": "bank",
+    "status": "implementation_written",
+    "local_replica_verified": false,
+    "live_network_deployed": false,
+    "source_folder": "projects/web-dbank"
+  },
+  {
     "id": "web-dice-duel",
     "title": "Dice Duel",
     "status": "implemented_with_targeted_browser_checks",
@@ -108,6 +118,36 @@
     "browser_structure_checked": true,
     "source_folder": "projects/web-grid-composition",
     "course_complete": false
+  },
+  {
+    "id": "web-icp-gallery",
+    "title": "Gallery Exchange",
+    "sdk": "0.24.3",
+    "backend": "market",
+    "status": "implementation_written",
+    "local_replica_verified": false,
+    "live_network_deployed": false,
+    "source_folder": "projects/web-icp-gallery"
+  },
+  {
+    "id": "web-icp-notes",
+    "title": "Canister Notes",
+    "sdk": "0.24.3",
+    "backend": "notes",
+    "status": "implementation_written",
+    "local_replica_verified": false,
+    "live_network_deployed": false,
+    "source_folder": "projects/web-icp-notes"
+  },
+  {
+    "id": "web-icp-token",
+    "title": "Paper Token",
+    "sdk": "0.24.3",
+    "backend": "token",
+    "status": "implementation_written",
+    "local_replica_verified": false,
+    "live_network_deployed": false,
+    "source_folder": "projects/web-icp-token"
   },
   {
     "id": "web-motivation-poster",

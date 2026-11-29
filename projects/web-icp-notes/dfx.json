@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "canisters": {
+    "notes": {
+      "type": "motoko",
+      "main": "src/main.mo"
+    },
+    "frontend": {
+      "type": "assets",
+      "dependencies": [
+        "notes"
+      ],
+      "source": [
+        "public"
+      ],
+      "build": [
+        "python3 tools/config.py notes"
+      ]
+    }
+  }
+}

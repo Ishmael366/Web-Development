@@ -1,0 +1,1 @@
+export const idlFactory=({IDL})=>{const note=IDL.Record({id:IDL.Nat,owner:IDL.Principal,title:IDL.Text,body:IDL.Text});return IDL.Service({createNote:IDL.Func([IDL.Text,IDL.Text],[IDL.Opt(IDL.Nat)],[]),readNotes:IDL.Func([],[IDL.Vec(note)],['query']),updateNote:IDL.Func([IDL.Nat,IDL.Text,IDL.Text],[IDL.Bool],[]),deleteNote:IDL.Func([IDL.Nat],[IDL.Bool],[])})};

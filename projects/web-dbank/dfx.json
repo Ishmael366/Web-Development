@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "canisters": {
+    "bank": {
+      "type": "motoko",
+      "main": "src/main.mo"
+    },
+    "frontend": {
+      "type": "assets",
+      "dependencies": [
+        "bank"
+      ],
+      "source": [
+        "public"
+      ],
+      "build": [
+        "python3 tools/config.py bank"
+      ]
+    }
+  }
+}

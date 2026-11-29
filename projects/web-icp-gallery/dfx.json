@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "canisters": {
+    "market": {
+      "type": "motoko",
+      "main": "src/main.mo"
+    },
+    "frontend": {
+      "type": "assets",
+      "dependencies": [
+        "market"
+      ],
+      "source": [
+        "public"
+      ],
+      "build": [
+        "python3 tools/config.py market"
+      ]
+    }
+  }
+}

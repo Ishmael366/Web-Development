@@ -1,0 +1,1 @@
+You may download and run the independently authored code for review, learning and testing. DFINITY SDK and browser packages retain their licenses.

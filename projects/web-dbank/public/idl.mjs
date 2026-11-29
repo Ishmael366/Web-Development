@@ -1,0 +1,1 @@
+export const idlFactory=({IDL})=>IDL.Service({readBalance:IDL.Func([],[IDL.Float64],['query']),topUp:IDL.Func([IDL.Float64],[IDL.Bool],[]),withdraw:IDL.Func([IDL.Float64],[IDL.Bool],[]),compound:IDL.Func([],[IDL.Float64],[])});

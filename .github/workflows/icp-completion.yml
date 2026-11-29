@@ -1,0 +1,41 @@
+name: Local Motoko application checks
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/icp-completion.yml'
+      - 'projects/web-dbank/**'
+      - 'projects/web-icp-notes/**'
+      - 'projects/web-icp-token/**'
+      - 'projects/web-icp-gallery/**'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: Prepare pinned SDK on the disposable runner
+        shell: bash
+        run: |
+          mkdir -p "$RUNNER_TEMP/dfx-bin"
+          cd "$RUNNER_TEMP/dfx-bin"
+          curl -fL --retry 2 -O https://github.com/dfinity/sdk/releases/download/0.24.3/dfx-0.24.3-x86_64-linux.tar.gz
+          curl -fL --retry 2 -O https://github.com/dfinity/sdk/releases/download/0.24.3/dfx-0.24.3-x86_64-linux.tar.gz.sha256
+          sha256sum --check dfx-0.24.3-x86_64-linux.tar.gz.sha256
+          tar -xzf dfx-0.24.3-x86_64-linux.tar.gz
+          echo "$RUNNER_TEMP/dfx-bin" >> "$GITHUB_PATH"
+      - name: Check all four apps against isolated local replicas
+        shell: bash
+        run: |
+          dfx --version
+          dfx identity new course-fixture --storage-mode plaintext
+          dfx identity use course-fixture
+          failed=0
+          for project in web-dbank web-icp-notes web-icp-token web-icp-gallery; do
+            echo "::group::$project"
+            (cd "projects/$project" && bash verify-local.sh) || failed=1
+            echo "::endgroup::"
+          done
+          exit "$failed"

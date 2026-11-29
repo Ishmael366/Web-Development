@@ -1,0 +1,1 @@
+export const idlFactory=({IDL})=>IDL.Service({balanceOf:IDL.Func([IDL.Principal],[IDL.Nat],['query']),symbol:IDL.Func([],[IDL.Text],['query']),transfer:IDL.Func([IDL.Principal,IDL.Nat],[IDL.Bool],[]),faucet:IDL.Func([],[IDL.Bool],[])});

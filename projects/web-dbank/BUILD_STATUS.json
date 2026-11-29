@@ -1,0 +1,10 @@
+{
+  "id": "web-dbank",
+  "title": "DBank",
+  "sdk": "0.24.3",
+  "backend": "bank",
+  "status": "implementation_written",
+  "local_replica_verified": false,
+  "live_network_deployed": false,
+  "source_folder": "projects/web-dbank"
+}
