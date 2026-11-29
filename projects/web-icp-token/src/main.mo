@@ -11,11 +11,11 @@ shared ({caller=creator}) actor class Token() {
  public query func balanceOf(p:Principal):async Nat { balance(p) };
  public query func symbol():async Text { "PAPER" };
  public shared({caller}) func transfer(to:Principal,amount:Nat):async Bool {
-  if(Principal.isAnonymous(caller) or Principal.isAnonymous(to) or amount==0 or Principal.equal(caller,to) or balance(caller)<amount){return false};
+  if(Principal.isAnonymous(caller) or Principal.isAnonymous(to) or amount==0 or Principal.equal(caller,to) or balance(caller) < amount){return false};
   balances.put(caller,balance(caller)-amount);balances.put(to,balance(to)+amount);true
  };
  public shared({caller}) func faucet():async Bool {
-  if(Principal.isAnonymous(caller) or Principal.equal(caller,treasury) or balance(treasury)<10){return false};
+  if(Principal.isAnonymous(caller) or Principal.equal(caller,treasury) or balance(treasury) < 10){return false};
   for(p in claimed.vals()){if(Principal.equal(p,caller)){return false}};
   balances.put(treasury,balance(treasury)-10);balances.put(caller,balance(caller)+10);claimed:=Array.append(claimed,[caller]);true
  };

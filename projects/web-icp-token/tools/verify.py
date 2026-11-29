@@ -8,7 +8,8 @@ def assert_true(value):
 def assert_false(value):
  if 'false' not in value:raise AssertionError(value)
 def new_identity():
- subprocess.run(['dfx','identity','new','fixture-reviewer','--storage-mode','plaintext'],check=True)
+ identities=subprocess.check_output(['dfx','identity','list'],text=True)
+ if 'fixture-reviewer' not in identities:subprocess.run(['dfx','identity','new','fixture-reviewer','--storage-mode','plaintext'],check=True,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
  return subprocess.check_output(['dfx','--identity','fixture-reviewer','identity','get-principal'],text=True).strip()
 
 owner=subprocess.check_output(['dfx','identity','get-principal'],text=True).strip();other=new_identity()

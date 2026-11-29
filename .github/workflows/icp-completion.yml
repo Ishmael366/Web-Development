@@ -30,7 +30,7 @@ jobs:
         shell: bash
         run: |
           dfx --version
-          dfx identity new course-fixture --storage-mode plaintext
+          dfx identity new course-fixture --storage-mode plaintext >/dev/null 2>&1
           dfx identity use course-fixture
           failed=0
           for project in web-dbank web-icp-notes web-icp-token web-icp-gallery; do
