@@ -1,0 +1,20 @@
+import {readFile,writeFile,rename,mkdir} from 'node:fs/promises';
+import {dirname} from 'node:path';
+import {fileURLToPath} from 'node:url';
+import {randomUUID} from 'node:crypto';
+export const escape=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+export function text(value,max=200){if(typeof value!=='string'||!value.trim()||value.trim().length>max)throw Object.assign(new Error(`Enter text between 1 and ${max} characters.`),{status:400});return value.trim()}
+export class Store{
+ constructor(file=null){this.file=file instanceof URL?fileURLToPath(file):file;this.rows=[];this.queue=Promise.resolve()}
+ async load(){if(!this.file)return this;try{const rows=JSON.parse(await readFile(this.file,'utf8'));if(!Array.isArray(rows))throw new Error('Invalid data file');this.rows=rows}catch(e){if(e.code!=='ENOENT')throw e}return this}
+ async mutate(fn){const job=this.queue.then(async()=>{const next=structuredClone(this.rows),result=fn(next);if(this.file){await mkdir(dirname(this.file),{recursive:true});const tmp=this.file+'.tmp-'+randomUUID();await writeFile(tmp,JSON.stringify(next,null,2),{mode:0o600});await rename(tmp,this.file)}this.rows=next;return result});this.queue=job.catch(()=>{});return job}
+ async add(data){return this.mutate(rows=>{const item={...data,id:randomUUID(),createdAt:new Date().toISOString()};rows.push(item);return item})}
+ async update(id,data){return this.mutate(rows=>{const i=rows.findIndex(r=>r.id===id);if(i<0)throw Object.assign(new Error('Item not found'),{status:404});rows[i]={...rows[i],...data,id};return rows[i]})}
+ async remove(id){return this.mutate(rows=>{const i=rows.findIndex(r=>r.id===id);if(i<0)throw Object.assign(new Error('Item not found'),{status:404});return rows.splice(i,1)[0]})}
+}
+export async function body(req){let data='';for await(const chunk of req){data+=chunk;if(Buffer.byteLength(data)>32768)throw Object.assign(new Error('Request too large'),{status:413})}try{return req.headers['content-type']?.includes('application/json')?JSON.parse(data||'{}'):Object.fromEntries(new URLSearchParams(data))}catch{throw Object.assign(new Error('Invalid request body'),{status:400})}}
+export function page(title,content){return `<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${escape(title)}</title><style>*{box-sizing:border-box}body{margin:0;background:#f4f2ec;color:#243c37;font:18px/1.6 system-ui}main{max-width:900px;margin:auto;padding:48px 24px}h1{font:clamp(3rem,8vw,5rem)/1 Georgia;margin:16px 0 24px}h2{line-height:1.2}article,form{background:white;padding:24px;border-radius:16px;margin:20px 0}input,textarea,button{font:inherit;padding:12px;border:1px solid #a9b5ad;border-radius:8px}label{display:block;margin:12px 0}input,textarea{display:block;width:100%;margin-top:6px}button{background:#243c37;color:white;cursor:pointer}button.secondary{background:transparent;color:#243c37}a{color:inherit}small{color:#596b65}.actions{display:flex;gap:12px;flex-wrap:wrap}.actions form{padding:0;margin:0}pre{white-space:pre-wrap;overflow-wrap:anywhere}.copy{white-space:pre-wrap}.eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:.8rem}</style><main><p class="eyebrow">${escape(title)}</p>${content}</main></html>`}
+export function html(res,markup,status=200){res.writeHead(status,{'Content-Type':'text/html; charset=utf-8','X-Content-Type-Options':'nosniff','Content-Security-Policy':"default-src 'none'; style-src 'unsafe-inline'; form-action 'self'; base-uri 'none'; frame-ancestors 'none'"});res.end(markup)}
+export function json(res,data,status=200){res.writeHead(status,{'Content-Type':'application/json; charset=utf-8','X-Content-Type-Options':'nosniff'});res.end(JSON.stringify(data))}
+export function redirect(res){res.writeHead(303,{Location:'/'});res.end()}
+export function protect(req){if(['GET','HEAD','OPTIONS'].includes(req.method))return;const origin=req.headers.origin;if(origin&&origin!==`http://${req.headers.host}`)throw Object.assign(new Error('Request origin rejected'),{status:403})}

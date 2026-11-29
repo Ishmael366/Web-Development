@@ -1,0 +1,11 @@
+{
+  "id": "web-blog",
+  "title": "Field Notes",
+  "status": "implemented_request_and_persistence_checks_passed",
+  "express_adapter_verified": false,
+  "request_handler_tests_passed": true,
+  "persistence_tests_passed": true,
+  "network_server_verified": false,
+  "source_folder": "projects/web-blog",
+  "course_complete": false
+}

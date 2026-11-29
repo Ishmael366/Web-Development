@@ -1,0 +1,1 @@
+import assert from'node:assert/strict';import{entries,search}from'./model.mjs';assert.equal(new Set(entries.map(x=>x.id)).size,entries.length);assert.equal(search('PARTY')[0].id,'party');assert.ok(search('','Nature').every(x=>x.category==='Nature'));assert.equal(search('not-a-symbol').length,0);assert.equal(search().length,entries.length);export const passed=true;

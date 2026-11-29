@@ -1,0 +1,1 @@
+You may download and run this independently authored source for review and testing. Open-Meteo data retains its CC BY 4.0 license and attribution.

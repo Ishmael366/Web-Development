@@ -1,0 +1,1 @@
+import assert from 'node:assert/strict';import{instruments,instrumentFor}from './model.mjs';assert.equal(Object.keys(instruments).length,7);assert.equal(instrumentFor('W').name,'Kick');assert.equal(instrumentFor('x'),null);export const passed=true;

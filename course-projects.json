@@ -1,0 +1,188 @@
+[
+  {
+    "id": "web-movie-ranking",
+    "title": "Screen Notes",
+    "status": "implemented_with_targeted_browser_checks",
+    "browser_structure_checked": true,
+    "source_folder": "projects/web-movie-ranking",
+    "course_complete": false
+  },
+  {
+    "id": "web-birthday-invite",
+    "title": "Summer Evening",
+    "status": "implemented_with_targeted_browser_checks",
+    "browser_structure_checked": true,
+    "source_folder": "projects/web-birthday-invite",
+    "course_complete": false
+  },
+  {
+    "id": "web-motivation-poster",
+    "title": "Small Steps",
+    "status": "implemented_with_targeted_browser_checks",
+    "browser_structure_checked": true,
+    "source_folder": "projects/web-motivation-poster",
+    "course_complete": false
+  },
+  {
+    "id": "web-colour-vocabulary",
+    "title": "Paleta",
+    "status": "implemented_with_targeted_browser_checks",
+    "browser_structure_checked": true,
+    "source_folder": "projects/web-colour-vocabulary",
+    "course_complete": false
+  },
+  {
+    "id": "web-css-flag",
+    "title": "Flag Composer",
+    "status": "implemented_with_targeted_browser_checks",
+    "browser_structure_checked": true,
+    "source_folder": "projects/web-css-flag",
+    "course_complete": false
+  },
+  {
+    "id": "web-agency",
+    "title": "Form & Field",
+    "status": "implemented_with_targeted_browser_checks",
+    "browser_structure_checked": true,
+    "source_folder": "projects/web-agency",
+    "course_complete": false
+  },
+  {
+    "id": "web-pricing",
+    "title": "Plans",
+    "status": "implemented_with_targeted_browser_checks",
+    "browser_structure_checked": false,
+    "browser_interaction_checked": true,
+    "browser_check_scope": "Annual prices 7.20 / 15.20 / 31.20 and plan selection",
+    "source_folder": "projects/web-pricing",
+    "course_complete": false
+  },
+  {
+    "id": "web-grid-composition",
+    "title": "Color Blocks",
+    "status": "implemented_with_targeted_browser_checks",
+    "browser_structure_checked": true,
+    "source_folder": "projects/web-grid-composition",
+    "course_complete": false
+  },
+  {
+    "id": "web-tindog",
+    "title": "TinDog",
+    "status": "implemented_with_targeted_browser_checks",
+    "browser_structure_checked": true,
+    "source_folder": "projects/web-tindog",
+    "course_complete": false
+  },
+  {
+    "id": "web-dice-duel",
+    "title": "Dice Duel",
+    "status": "implemented_with_targeted_browser_checks",
+    "browser_structure_checked": false,
+    "browser_interaction_checked": true,
+    "browser_check_scope": "Roll changed dice and announced winner",
+    "source_folder": "projects/web-dice-duel",
+    "course_complete": false
+  },
+  {
+    "id": "web-drum-kit",
+    "title": "Rhythm Room",
+    "status": "implemented_with_targeted_browser_checks",
+    "browser_structure_checked": false,
+    "browser_interaction_checked": true,
+    "browser_check_scope": "Pad click updates feedback; sound remained disabled",
+    "source_folder": "projects/web-drum-kit",
+    "course_complete": false
+  },
+  {
+    "id": "web-simon",
+    "title": "Sequence",
+    "status": "implemented_with_targeted_browser_checks",
+    "browser_structure_checked": false,
+    "browser_interaction_checked": true,
+    "browser_check_scope": "Start plays watch phase, then enables input; full-round browser play not checked",
+    "source_folder": "projects/web-simon",
+    "course_complete": false
+  },
+  {
+    "id": "web-band-generator",
+    "title": "After Hours",
+    "status": "implemented_request_and_persistence_checks_passed",
+    "express_adapter_verified": false,
+    "request_handler_tests_passed": true,
+    "persistence_tests_passed": null,
+    "network_server_verified": false,
+    "source_folder": "projects/web-band-generator",
+    "course_complete": false
+  },
+  {
+    "id": "web-todo-list",
+    "title": "Today",
+    "status": "implemented_request_and_persistence_checks_passed",
+    "express_adapter_verified": false,
+    "request_handler_tests_passed": true,
+    "persistence_tests_passed": true,
+    "network_server_verified": false,
+    "source_folder": "projects/web-todo-list",
+    "course_complete": false
+  },
+  {
+    "id": "web-blog",
+    "title": "Field Notes",
+    "status": "implemented_request_and_persistence_checks_passed",
+    "express_adapter_verified": false,
+    "request_handler_tests_passed": true,
+    "persistence_tests_passed": true,
+    "network_server_verified": false,
+    "source_folder": "projects/web-blog",
+    "course_complete": false
+  },
+  {
+    "id": "web-articles-api",
+    "title": "Article Desk",
+    "status": "implemented_request_and_persistence_checks_passed",
+    "express_adapter_verified": false,
+    "request_handler_tests_passed": true,
+    "persistence_tests_passed": true,
+    "network_server_verified": false,
+    "source_folder": "projects/web-articles-api",
+    "course_complete": false
+  },
+  {
+    "id": "web-react-keeper",
+    "title": "Pocket Notes",
+    "status": "implemented_with_browser_checks",
+    "model_tests_passed": true,
+    "browser_interaction_checked": true,
+    "browser_check_scope": "create, reload persistence, search, delete",
+    "source_folder": "projects/web-react-keeper",
+    "course_complete": false
+  },
+  {
+    "id": "web-react-emojipedia",
+    "title": "Small Signals",
+    "status": "implemented_with_browser_checks",
+    "model_tests_passed": true,
+    "browser_interaction_checked": true,
+    "browser_check_scope": "category and text filters combine correctly",
+    "source_folder": "projects/web-react-emojipedia",
+    "course_complete": false
+  },
+  {
+    "id": "web-weather",
+    "title": "Outlook",
+    "model_tests_passed": true,
+    "browser_interaction_checked": true,
+    "live_api_verified": true,
+    "source_folder": "projects/web-weather",
+    "course_complete": false
+  },
+  {
+    "id": "web-book-notes",
+    "title": "Reading Room",
+    "model_validation_passed": true,
+    "postgres_integration_verified": false,
+    "express_integration_verified": false,
+    "source_folder": "projects/web-book-notes",
+    "course_complete": false
+  }
+]

@@ -1,0 +1,1 @@
+import assert from 'node:assert/strict';import{compare,roll}from './model.mjs';assert.equal(compare(6,1),1);assert.equal(compare(1,6),2);assert.equal(compare(3,3),0);assert.throws(()=>compare(0,5),RangeError);assert.equal(roll(()=>0),1);assert.equal(roll(()=>.999),6);export const passed=true;

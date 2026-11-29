@@ -1,0 +1,9 @@
+{
+  "id": "web-book-notes",
+  "title": "Reading Room",
+  "model_validation_passed": true,
+  "postgres_integration_verified": false,
+  "express_integration_verified": false,
+  "source_folder": "projects/web-book-notes",
+  "course_complete": false
+}

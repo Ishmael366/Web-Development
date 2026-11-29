@@ -1,0 +1,9 @@
+{
+  "id": "web-weather",
+  "title": "Outlook",
+  "model_tests_passed": true,
+  "browser_interaction_checked": true,
+  "live_api_verified": true,
+  "source_folder": "projects/web-weather",
+  "course_complete": false
+}

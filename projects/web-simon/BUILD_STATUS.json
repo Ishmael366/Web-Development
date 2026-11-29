@@ -1,0 +1,10 @@
+{
+  "id": "web-simon",
+  "title": "Sequence",
+  "status": "implemented_with_targeted_browser_checks",
+  "browser_structure_checked": false,
+  "browser_interaction_checked": true,
+  "browser_check_scope": "Start plays watch phase, then enables input; full-round browser play not checked",
+  "source_folder": "projects/web-simon",
+  "course_complete": false
+}

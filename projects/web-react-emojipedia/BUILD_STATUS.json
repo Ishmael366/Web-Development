@@ -1,0 +1,10 @@
+{
+  "id": "web-react-emojipedia",
+  "title": "Small Signals",
+  "status": "implemented_with_browser_checks",
+  "model_tests_passed": true,
+  "browser_interaction_checked": true,
+  "browser_check_scope": "category and text filters combine correctly",
+  "source_folder": "projects/web-react-emojipedia",
+  "course_complete": false
+}

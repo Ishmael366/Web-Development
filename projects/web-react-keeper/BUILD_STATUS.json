@@ -1,0 +1,10 @@
+{
+  "id": "web-react-keeper",
+  "title": "Pocket Notes",
+  "status": "implemented_with_browser_checks",
+  "model_tests_passed": true,
+  "browser_interaction_checked": true,
+  "browser_check_scope": "create, reload persistence, search, delete",
+  "source_folder": "projects/web-react-keeper",
+  "course_complete": false
+}
