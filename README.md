@@ -23,6 +23,7 @@ Independent source folders with per-project run instructions and verification st
 - [Small Steps](projects/web-motivation-poster/) — [Run instructions](projects/web-motivation-poster/README.md)
 - [Screen Notes](projects/web-movie-ranking/) — [Run instructions](projects/web-movie-ranking/README.md)
 - [Permalist](projects/web-permalist/) — [Run instructions](projects/web-permalist/README.md)
+- [Selected Work](projects/web-personal-site/) — [Run instructions](projects/web-personal-site/README.md)
 - [Plans](projects/web-pricing/) — [Run instructions](projects/web-pricing/README.md)
 - [QR Studio](projects/web-qr-code/) — [Run instructions](projects/web-qr-code/README.md)
 - [Small Signals](projects/web-react-emojipedia/) — [Run instructions](projects/web-react-emojipedia/README.md)

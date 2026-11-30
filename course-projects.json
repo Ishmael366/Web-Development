@@ -169,6 +169,18 @@
     "source_folder": "projects/web-permalist"
   },
   {
+    "id": "web-personal-site",
+    "title": "Selected Work",
+    "description": "An original responsive personal portfolio with selected projects, an about page and a printable project profile.",
+    "static_links_checked": true,
+    "course_milestones": [
+      "HTML portfolio website",
+      "Online resume",
+      "Capstone personal site"
+    ],
+    "source_folder": "projects/web-personal-site"
+  },
+  {
     "id": "web-pricing",
     "title": "Plans",
     "status": "implemented_with_targeted_browser_checks",
