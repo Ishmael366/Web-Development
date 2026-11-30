@@ -2,8 +2,10 @@
   "id": "web-secrets",
   "title": "Quiet Confessions",
   "description": "A PostgreSQL-backed anonymous confessions application with email/password registration, salted password hashes, server-side sessions, Google OpenID Connect sign-in, account-owned editing and deletion, and a public feed that omits account identities. Google credentials stay on the server; live Google consent requires your own configured app.",
-  "status": "implementation_written",
-  "tests_passed": false,
+  "tests_passed": true,
   "live_service_verified": false,
-  "source_folder": "projects/web-secrets"
+  "fixture_tests_passed": true,
+  "verification_run": "https://github.com/Ishmael366/Web-Development/actions/runs/46324586909",
+  "source_folder": "projects/web-secrets",
+  "status": "source_published"
 }

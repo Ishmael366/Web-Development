@@ -1,7 +1,11 @@
 {
   "id": "web-travel-tracker",
   "title": "Places",
-  "status": "implementation_written",
-  "integration_verified": false,
-  "source_folder": "projects/web-travel-tracker"
+  "fixture_tests_passed": true,
+  "verification_run": "https://github.com/Ishmael366/Web-Development/actions/runs/46321839960",
+  "tests_passed": true,
+  "description": "Places makes a personal travel record visible on a world map. Selecting a country adds it to the visited collection, updates the map and keeps the change in PostgreSQL for the next visit. The country selector also provides a keyboard route through the experience, so the map is not the only control. The map uses real country geometry, while the database represents each visit as a relationship rather than a repeated text label.",
+  "source_folder": "projects/web-travel-tracker",
+  "status": "source_published",
+  "live_service_verified": false
 }

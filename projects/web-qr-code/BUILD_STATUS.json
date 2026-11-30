@@ -2,8 +2,10 @@
   "id": "web-qr-code",
   "title": "QR Studio",
   "description": "A Node command-line QR generator with interactive prompts, URL validation, configurable error correction and a saved text companion. The generated PNG encodes the actual submitted HTTP(S) URL. Existing output files are preserved.",
-  "status": "implementation_written",
-  "tests_passed": false,
+  "tests_passed": true,
   "live_service_verified": false,
-  "source_folder": "projects/web-qr-code"
+  "fixture_tests_passed": true,
+  "verification_run": "https://github.com/Ishmael366/Web-Development/actions/runs/46324586909",
+  "source_folder": "projects/web-qr-code",
+  "status": "source_published"
 }

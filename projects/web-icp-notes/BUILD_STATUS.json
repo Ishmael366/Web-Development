@@ -1,10 +1,11 @@
 {
   "id": "web-icp-notes",
   "title": "Canister Notes",
-  "sdk": "0.24.3",
-  "backend": "notes",
-  "status": "implementation_written",
-  "local_replica_verified": false,
-  "live_network_deployed": false,
-  "source_folder": "projects/web-icp-notes"
+  "fixture_tests_passed": true,
+  "verification_run": "https://github.com/Ishmael366/Web-Development/actions/runs/46324711831",
+  "tests_passed": true,
+  "description": "Canister Notes connects a React writing interface to account-owned records in a Motoko backend. A signed-in principal can create a note, return to its saved content, revise it or delete it, while another principal receives no ownership rights over that record. The frontend calls the actual canister interface rather than a mock browser store. Local tests verify the record lifecycle and persistence across upgrades; the separate live Internet Identity browser flow still needs its owner\u2019s verification.",
+  "source_folder": "projects/web-icp-notes",
+  "status": "source_published",
+  "live_service_verified": false
 }

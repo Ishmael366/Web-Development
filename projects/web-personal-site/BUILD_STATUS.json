@@ -1,12 +1,15 @@
 {
   "id": "web-personal-site",
   "title": "Selected Work",
-  "description": "An original responsive personal portfolio with selected projects, an about page and a printable project profile.",
-  "static_links_checked": true,
+  "description": "Selected Work is a complete small personal website with a clear introduction, three real project examples, an about page and a printable profile. Shared navigation keeps those pages connected, while a responsive grid and fluid typography adapt the presentation to smaller screens. The project links outward to the wider existing portfolio and its full r\u00e9sum\u00e9. Its profile summarises published builds and tools without adding invented employment, qualifications or certifications.",
   "course_milestones": [
     "HTML portfolio website",
     "Online resume",
     "Capstone personal site"
   ],
-  "source_folder": "projects/web-personal-site"
+  "browser_ui_capture_verified": true,
+  "browser_navigation_verified": true,
+  "source_folder": "projects/web-personal-site",
+  "status": "source_published",
+  "live_service_verified": false
 }

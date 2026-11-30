@@ -1,8 +1,7 @@
 {
   "id": "web-css-flag",
   "title": "Flag Composer",
-  "status": "implemented_with_targeted_browser_checks",
-  "browser_structure_checked": true,
   "source_folder": "projects/web-css-flag",
-  "course_complete": false
+  "status": "source_published",
+  "live_service_verified": false
 }

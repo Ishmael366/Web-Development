@@ -2,293 +2,282 @@
   {
     "id": "web-agency",
     "title": "Form & Field",
-    "status": "implemented_with_targeted_browser_checks",
-    "browser_structure_checked": true,
     "source_folder": "projects/web-agency",
-    "course_complete": false
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "id": "web-articles-api",
     "title": "Article Desk",
-    "status": "implemented_request_and_persistence_checks_passed",
-    "express_adapter_verified": false,
-    "request_handler_tests_passed": true,
-    "persistence_tests_passed": true,
-    "network_server_verified": false,
     "source_folder": "projects/web-articles-api",
-    "course_complete": false
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "id": "web-band-generator",
     "title": "After Hours",
-    "status": "ejs_implementation_written",
-    "tests_passed": false,
-    "source_folder": "projects/web-band-generator"
+    "tests_passed": true,
+    "fixture_tests_passed": true,
+    "verification_run": "https://github.com/Ishmael366/Web-Development/actions/runs/46324586909",
+    "source_folder": "projects/web-band-generator",
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "id": "web-birthday-invite",
     "title": "Summer Evening",
-    "status": "implemented_with_targeted_browser_checks",
-    "browser_structure_checked": true,
     "source_folder": "projects/web-birthday-invite",
-    "course_complete": false
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "id": "web-blog",
     "title": "Field Notes",
-    "status": "implemented_request_and_persistence_checks_passed",
-    "express_adapter_verified": false,
-    "request_handler_tests_passed": true,
-    "persistence_tests_passed": true,
-    "network_server_verified": false,
     "source_folder": "projects/web-blog",
-    "course_complete": false
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "id": "web-book-notes",
     "title": "Reading Room",
-    "model_validation_passed": true,
-    "postgres_integration_verified": true,
-    "express_integration_verified": false,
+    "verification_run": "https://github.com/Ishmael366/Web-Development/actions/runs/46317055383",
     "source_folder": "projects/web-book-notes",
-    "course_complete": false,
-    "verification_run": "https://github.com/Ishmael366/Web-Development/actions/runs/46317055383"
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "id": "web-colour-vocabulary",
     "title": "Paleta",
-    "status": "implemented_with_targeted_browser_checks",
-    "browser_structure_checked": true,
     "source_folder": "projects/web-colour-vocabulary",
-    "course_complete": false
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "id": "web-css-flag",
     "title": "Flag Composer",
-    "status": "implemented_with_targeted_browser_checks",
-    "browser_structure_checked": true,
     "source_folder": "projects/web-css-flag",
-    "course_complete": false
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "id": "web-dbank",
     "title": "DBank",
-    "sdk": "0.24.3",
-    "backend": "bank",
-    "status": "implementation_written",
-    "local_replica_verified": false,
-    "live_network_deployed": false,
-    "source_folder": "projects/web-dbank"
+    "fixture_tests_passed": true,
+    "verification_run": "https://github.com/Ishmael366/Web-Development/actions/runs/46324711831",
+    "tests_passed": true,
+    "description": "DBank demonstrates how a small balance application can keep its state inside a Motoko canister. The interface reads the current educational balance and requests deposits, withdrawals or a time-based compounding operation from the actual backend. Bounds and sufficient-balance checks reject unsupported changes. Local-replica tests also upgrade the canister and confirm the stored balance remains available. The project is a local programming exercise and does not hold or move money.",
+    "source_folder": "projects/web-dbank",
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "id": "web-dice-duel",
     "title": "Dice Duel",
-    "status": "implemented_with_targeted_browser_checks",
-    "browser_structure_checked": false,
-    "browser_interaction_checked": true,
-    "browser_check_scope": "Roll changed dice and announced winner",
     "source_folder": "projects/web-dice-duel",
-    "course_complete": false
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "id": "web-drum-kit",
     "title": "Rhythm Room",
-    "status": "implemented_with_targeted_browser_checks",
-    "browser_structure_checked": false,
-    "browser_interaction_checked": true,
-    "browser_check_scope": "Pad click updates feedback; sound remained disabled",
     "source_folder": "projects/web-drum-kit",
-    "course_complete": false
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "id": "web-family-travel-tracker",
     "title": "Shared Horizons",
-    "status": "implementation_written",
-    "integration_verified": false,
-    "source_folder": "projects/web-family-travel-tracker"
+    "fixture_tests_passed": true,
+    "verification_run": "https://github.com/Ishmael366/Web-Development/actions/runs/46321839960",
+    "tests_passed": true,
+    "description": "Shared Horizons gives each family member a separate view of the places they have visited. The active profile determines which countries appear on the map and which totals are shown, with a distinct colour making that context clear. Adding or removing a country affects only that traveller\u2019s record. The application combines the geographic interface with a relational model that can preserve several independent travel histories in one database.",
+    "source_folder": "projects/web-family-travel-tracker",
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "id": "web-grid-composition",
     "title": "Color Blocks",
-    "status": "implemented_with_targeted_browser_checks",
-    "browser_structure_checked": true,
     "source_folder": "projects/web-grid-composition",
-    "course_complete": false
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "id": "web-icp-gallery",
     "title": "Gallery Exchange",
-    "sdk": "0.24.3",
-    "backend": "market",
-    "status": "implementation_written",
-    "local_replica_verified": false,
-    "live_network_deployed": false,
-    "source_folder": "projects/web-icp-gallery"
+    "fixture_tests_passed": true,
+    "verification_run": "https://github.com/Ishmael366/Web-Development/actions/runs/46324711831",
+    "tests_passed": true,
+    "description": "Gallery Exchange combines user-supplied artwork with an ownership and listing workflow. An image is stored with its title and owning principal, then can be listed or withdrawn from sale by that owner. A purchase exchanges local demonstration credits and ownership in the same backend operation, preventing a separated payment and transfer step. The React interface presents owned and discoverable items, while local tests exercise permissions, balances and upgrade persistence. No production marketplace deployment or valuable-token sale is claimed.",
+    "source_folder": "projects/web-icp-gallery",
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "id": "web-icp-notes",
     "title": "Canister Notes",
-    "sdk": "0.24.3",
-    "backend": "notes",
-    "status": "implementation_written",
-    "local_replica_verified": false,
-    "live_network_deployed": false,
-    "source_folder": "projects/web-icp-notes"
+    "fixture_tests_passed": true,
+    "verification_run": "https://github.com/Ishmael366/Web-Development/actions/runs/46324711831",
+    "tests_passed": true,
+    "description": "Canister Notes connects a React writing interface to account-owned records in a Motoko backend. A signed-in principal can create a note, return to its saved content, revise it or delete it, while another principal receives no ownership rights over that record. The frontend calls the actual canister interface rather than a mock browser store. Local tests verify the record lifecycle and persistence across upgrades; the separate live Internet Identity browser flow still needs its owner\u2019s verification.",
+    "source_folder": "projects/web-icp-notes",
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "id": "web-icp-token",
     "title": "Paper Token",
-    "sdk": "0.24.3",
-    "backend": "token",
-    "status": "implementation_written",
-    "local_replica_verified": false,
-    "live_network_deployed": false,
-    "source_folder": "projects/web-icp-token"
+    "fixture_tests_passed": true,
+    "verification_run": "https://github.com/Ishmael366/Web-Development/actions/runs/46324711831",
+    "tests_passed": true,
+    "description": "Paper Token makes a principal-based credit ledger inspectable through a small React interface. Users can examine balances, request a once-per-identity distribution and transfer permitted quantities between principals. The backend performs the balance and identity checks, and its persisted entries survive a canister upgrade. The implementation uses local demonstration credits with no monetary value, allowing transfer and distribution behavior to be examined without a valuable asset or production wallet transaction.",
+    "source_folder": "projects/web-icp-token",
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "id": "web-motivation-poster",
     "title": "Small Steps",
-    "status": "implemented_with_targeted_browser_checks",
-    "browser_structure_checked": true,
     "source_folder": "projects/web-motivation-poster",
-    "course_complete": false
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "id": "web-movie-ranking",
     "title": "Screen Notes",
-    "status": "implemented_with_targeted_browser_checks",
-    "browser_structure_checked": true,
     "source_folder": "projects/web-movie-ranking",
-    "course_complete": false
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "id": "web-permalist",
     "title": "Permalist",
-    "status": "implementation_written",
-    "integration_verified": false,
-    "source_folder": "projects/web-permalist"
+    "fixture_tests_passed": true,
+    "verification_run": "https://github.com/Ishmael366/Web-Development/actions/runs/46321839960",
+    "tests_passed": true,
+    "description": "Permalist is a focused checklist for work that needs to remain available after the browser or server closes. Tasks can be added, edited in place, checked off and removed as plans change. Unfinished items remain ahead of completed work, keeping the next action easy to find. The browser interface and server routes use the same persisted task records, so the project demonstrates a complete edit-and-save loop rather than a temporary visual list.",
+    "source_folder": "projects/web-permalist",
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "id": "web-personal-site",
     "title": "Selected Work",
-    "description": "An original responsive personal portfolio with selected projects, an about page and a printable project profile.",
-    "static_links_checked": true,
+    "description": "Selected Work is a complete small personal website with a clear introduction, three real project examples, an about page and a printable profile. Shared navigation keeps those pages connected, while a responsive grid and fluid typography adapt the presentation to smaller screens. The project links outward to the wider existing portfolio and its full r\u00e9sum\u00e9. Its profile summarises published builds and tools without adding invented employment, qualifications or certifications.",
     "course_milestones": [
       "HTML portfolio website",
       "Online resume",
       "Capstone personal site"
     ],
-    "source_folder": "projects/web-personal-site"
+    "browser_ui_capture_verified": true,
+    "browser_navigation_verified": true,
+    "source_folder": "projects/web-personal-site",
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "id": "web-pricing",
     "title": "Plans",
-    "status": "implemented_with_targeted_browser_checks",
-    "browser_structure_checked": false,
-    "browser_interaction_checked": true,
-    "browser_check_scope": "Annual prices 7.20 / 15.20 / 31.20 and plan selection",
     "source_folder": "projects/web-pricing",
-    "course_complete": false
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "id": "web-qr-code",
     "title": "QR Studio",
     "description": "A Node command-line QR generator with interactive prompts, URL validation, configurable error correction and a saved text companion. The generated PNG encodes the actual submitted HTTP(S) URL. Existing output files are preserved.",
-    "status": "implementation_written",
-    "tests_passed": false,
+    "tests_passed": true,
     "live_service_verified": false,
-    "source_folder": "projects/web-qr-code"
+    "fixture_tests_passed": true,
+    "verification_run": "https://github.com/Ishmael366/Web-Development/actions/runs/46324586909",
+    "source_folder": "projects/web-qr-code",
+    "status": "source_published"
   },
   {
     "id": "web-react-emojipedia",
     "title": "Small Signals",
-    "status": "implemented_with_browser_checks",
-    "model_tests_passed": true,
-    "browser_interaction_checked": true,
-    "browser_check_scope": "category and text filters combine correctly",
     "source_folder": "projects/web-react-emojipedia",
-    "course_complete": false
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "id": "web-react-keeper",
     "title": "Pocket Notes",
-    "status": "implemented_with_browser_checks",
-    "model_tests_passed": true,
-    "browser_interaction_checked": true,
-    "browser_check_scope": "create, reload persistence, search, delete",
     "source_folder": "projects/web-react-keeper",
-    "course_complete": false
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "id": "web-secret-window",
     "title": "Whisper Window",
     "description": "An Express and EJS interface to the public Secrets API, using Axios on the server. A refresh retrieves an actual anonymous secret with request timeouts and error handling; the page escapes third-party text and does not invent a fallback response. This read-only client is separate from the account-based Quiet Confessions app.",
-    "status": "implementation_written",
     "tests_passed": false,
     "live_service_verified": false,
-    "source_folder": "projects/web-secret-window"
+    "external_blocker": "Public upstream Secrets API returned an error during live verification; response validation and rendering fixtures pass.",
+    "fixture_tests_passed": true,
+    "verification_run": "https://github.com/Ishmael366/Web-Development/actions/runs/46326276822",
+    "source_folder": "projects/web-secret-window",
+    "status": "source_published_external_service_unavailable"
   },
   {
     "id": "web-secrets",
     "title": "Quiet Confessions",
     "description": "A PostgreSQL-backed anonymous confessions application with email/password registration, salted password hashes, server-side sessions, Google OpenID Connect sign-in, account-owned editing and deletion, and a public feed that omits account identities. Google credentials stay on the server; live Google consent requires your own configured app.",
-    "status": "implementation_written",
-    "tests_passed": false,
+    "tests_passed": true,
     "live_service_verified": false,
-    "source_folder": "projects/web-secrets"
+    "fixture_tests_passed": true,
+    "verification_run": "https://github.com/Ishmael366/Web-Development/actions/runs/46324586909",
+    "source_folder": "projects/web-secrets",
+    "status": "source_published"
   },
   {
     "id": "web-secrets-access",
     "title": "The Archive",
     "description": "An Express middleware exercise with a password-protected archive, server-side sessions, request validation, CSRF protection and rate-limited access attempts. This shared-password local exercise is separate from the full account-based Secrets application.",
-    "status": "implementation_written",
-    "tests_passed": false,
+    "tests_passed": true,
     "live_service_verified": false,
-    "source_folder": "projects/web-secrets-access"
+    "fixture_tests_passed": true,
+    "verification_run": "https://github.com/Ishmael366/Web-Development/actions/runs/46324586909",
+    "source_folder": "projects/web-secrets-access",
+    "status": "source_published"
   },
   {
     "id": "web-simon",
     "title": "Sequence",
-    "status": "implemented_with_targeted_browser_checks",
-    "browser_structure_checked": false,
-    "browser_interaction_checked": true,
-    "browser_check_scope": "Start plays watch phase, then enables input; full-round browser play not checked",
     "source_folder": "projects/web-simon",
-    "course_complete": false
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "id": "web-tindog",
     "title": "TinDog",
-    "status": "implemented_with_targeted_browser_checks",
-    "browser_structure_checked": true,
     "source_folder": "projects/web-tindog",
-    "course_complete": false
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "id": "web-todo-list",
     "title": "Today",
-    "status": "implemented_request_and_persistence_checks_passed",
-    "express_adapter_verified": false,
-    "request_handler_tests_passed": true,
-    "persistence_tests_passed": true,
-    "network_server_verified": false,
     "source_folder": "projects/web-todo-list",
-    "course_complete": false
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "id": "web-travel-tracker",
     "title": "Places",
-    "status": "implementation_written",
-    "integration_verified": false,
-    "source_folder": "projects/web-travel-tracker"
+    "fixture_tests_passed": true,
+    "verification_run": "https://github.com/Ishmael366/Web-Development/actions/runs/46321839960",
+    "tests_passed": true,
+    "description": "Places makes a personal travel record visible on a world map. Selecting a country adds it to the visited collection, updates the map and keeps the change in PostgreSQL for the next visit. The country selector also provides a keyboard route through the experience, so the map is not the only control. The map uses real country geometry, while the database represents each visit as a relationship rather than a repeated text label.",
+    "source_folder": "projects/web-travel-tracker",
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "id": "web-weather",
     "title": "Outlook",
-    "model_tests_passed": true,
-    "browser_interaction_checked": true,
-    "live_api_verified": true,
     "source_folder": "projects/web-weather",
-    "course_complete": false
+    "status": "source_published",
+    "live_service_verified": false
   }
 ]

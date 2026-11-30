@@ -2,8 +2,10 @@
   "id": "web-secrets-access",
   "title": "The Archive",
   "description": "An Express middleware exercise with a password-protected archive, server-side sessions, request validation, CSRF protection and rate-limited access attempts. This shared-password local exercise is separate from the full account-based Secrets application.",
-  "status": "implementation_written",
-  "tests_passed": false,
+  "tests_passed": true,
   "live_service_verified": false,
-  "source_folder": "projects/web-secrets-access"
+  "fixture_tests_passed": true,
+  "verification_run": "https://github.com/Ishmael366/Web-Development/actions/runs/46324586909",
+  "source_folder": "projects/web-secrets-access",
+  "status": "source_published"
 }

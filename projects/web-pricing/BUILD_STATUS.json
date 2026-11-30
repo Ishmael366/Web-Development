@@ -1,10 +1,7 @@
 {
   "id": "web-pricing",
   "title": "Plans",
-  "status": "implemented_with_targeted_browser_checks",
-  "browser_structure_checked": false,
-  "browser_interaction_checked": true,
-  "browser_check_scope": "Annual prices 7.20 / 15.20 / 31.20 and plan selection",
   "source_folder": "projects/web-pricing",
-  "course_complete": false
+  "status": "source_published",
+  "live_service_verified": false
 }

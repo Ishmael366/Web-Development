@@ -1,10 +1,11 @@
 {
   "id": "web-icp-gallery",
   "title": "Gallery Exchange",
-  "sdk": "0.24.3",
-  "backend": "market",
-  "status": "implementation_written",
-  "local_replica_verified": false,
-  "live_network_deployed": false,
-  "source_folder": "projects/web-icp-gallery"
+  "fixture_tests_passed": true,
+  "verification_run": "https://github.com/Ishmael366/Web-Development/actions/runs/46324711831",
+  "tests_passed": true,
+  "description": "Gallery Exchange combines user-supplied artwork with an ownership and listing workflow. An image is stored with its title and owning principal, then can be listed or withdrawn from sale by that owner. A purchase exchanges local demonstration credits and ownership in the same backend operation, preventing a separated payment and transfer step. The React interface presents owned and discoverable items, while local tests exercise permissions, balances and upgrade persistence. No production marketplace deployment or valuable-token sale is claimed.",
+  "source_folder": "projects/web-icp-gallery",
+  "status": "source_published",
+  "live_service_verified": false
 }

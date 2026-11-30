@@ -1,11 +1,7 @@
 {
   "id": "web-todo-list",
   "title": "Today",
-  "status": "implemented_request_and_persistence_checks_passed",
-  "express_adapter_verified": false,
-  "request_handler_tests_passed": true,
-  "persistence_tests_passed": true,
-  "network_server_verified": false,
   "source_folder": "projects/web-todo-list",
-  "course_complete": false
+  "status": "source_published",
+  "live_service_verified": false
 }

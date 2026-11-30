@@ -1,7 +1,10 @@
 {
   "id": "web-band-generator",
   "title": "After Hours",
-  "status": "ejs_implementation_written",
-  "tests_passed": false,
-  "source_folder": "projects/web-band-generator"
+  "tests_passed": true,
+  "fixture_tests_passed": true,
+  "verification_run": "https://github.com/Ishmael366/Web-Development/actions/runs/46324586909",
+  "source_folder": "projects/web-band-generator",
+  "status": "source_published",
+  "live_service_verified": false
 }

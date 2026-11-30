@@ -1,6 +1,8 @@
 # Web development projects
 
-Independent source folders with per-project run instructions and verification status. Entire course completion and live external-service integration are not inferred from a source upload.
+32 independent source folders, each with its own entry point and local run instructions. Download this repository with Code → Download ZIP, then open the individual folder. No Mac-specific paths or private credentials are required in the source.
+
+Full course completion is not claimed. The latest verification and prerequisites are in each BUILD_STATUS.json, course-projects.json and [coverage notes](COURSE_COVERAGE.md). Source, fixture checks, real-browser verification and live account access are recorded separately.
 
 ## Projects
 

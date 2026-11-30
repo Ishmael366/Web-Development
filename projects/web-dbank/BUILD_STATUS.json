@@ -1,10 +1,11 @@
 {
   "id": "web-dbank",
   "title": "DBank",
-  "sdk": "0.24.3",
-  "backend": "bank",
-  "status": "implementation_written",
-  "local_replica_verified": false,
-  "live_network_deployed": false,
-  "source_folder": "projects/web-dbank"
+  "fixture_tests_passed": true,
+  "verification_run": "https://github.com/Ishmael366/Web-Development/actions/runs/46324711831",
+  "tests_passed": true,
+  "description": "DBank demonstrates how a small balance application can keep its state inside a Motoko canister. The interface reads the current educational balance and requests deposits, withdrawals or a time-based compounding operation from the actual backend. Bounds and sufficient-balance checks reject unsupported changes. Local-replica tests also upgrade the canister and confirm the stored balance remains available. The project is a local programming exercise and does not hold or move money.",
+  "source_folder": "projects/web-dbank",
+  "status": "source_published",
+  "live_service_verified": false
 }

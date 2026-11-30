@@ -1,7 +1,11 @@
 {
   "id": "web-permalist",
   "title": "Permalist",
-  "status": "implementation_written",
-  "integration_verified": false,
-  "source_folder": "projects/web-permalist"
+  "fixture_tests_passed": true,
+  "verification_run": "https://github.com/Ishmael366/Web-Development/actions/runs/46321839960",
+  "tests_passed": true,
+  "description": "Permalist is a focused checklist for work that needs to remain available after the browser or server closes. Tasks can be added, edited in place, checked off and removed as plans change. Unfinished items remain ahead of completed work, keeping the next action easy to find. The browser interface and server routes use the same persisted task records, so the project demonstrates a complete edit-and-save loop rather than a temporary visual list.",
+  "source_folder": "projects/web-permalist",
+  "status": "source_published",
+  "live_service_verified": false
 }

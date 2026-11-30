@@ -1,10 +1,11 @@
 {
   "id": "web-icp-token",
   "title": "Paper Token",
-  "sdk": "0.24.3",
-  "backend": "token",
-  "status": "implementation_written",
-  "local_replica_verified": false,
-  "live_network_deployed": false,
-  "source_folder": "projects/web-icp-token"
+  "fixture_tests_passed": true,
+  "verification_run": "https://github.com/Ishmael366/Web-Development/actions/runs/46324711831",
+  "tests_passed": true,
+  "description": "Paper Token makes a principal-based credit ledger inspectable through a small React interface. Users can examine balances, request a once-per-identity distribution and transfer permitted quantities between principals. The backend performs the balance and identity checks, and its persisted entries survive a canister upgrade. The implementation uses local demonstration credits with no monetary value, allowing transfer and distribution behavior to be examined without a valuable asset or production wallet transaction.",
+  "source_folder": "projects/web-icp-token",
+  "status": "source_published",
+  "live_service_verified": false
 }

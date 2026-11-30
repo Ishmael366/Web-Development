@@ -1,7 +1,11 @@
 {
   "id": "web-family-travel-tracker",
   "title": "Shared Horizons",
-  "status": "implementation_written",
-  "integration_verified": false,
-  "source_folder": "projects/web-family-travel-tracker"
+  "fixture_tests_passed": true,
+  "verification_run": "https://github.com/Ishmael366/Web-Development/actions/runs/46321839960",
+  "tests_passed": true,
+  "description": "Shared Horizons gives each family member a separate view of the places they have visited. The active profile determines which countries appear on the map and which totals are shown, with a distinct colour making that context clear. Adding or removing a country affects only that traveller\u2019s record. The application combines the geographic interface with a relational model that can preserve several independent travel histories in one database.",
+  "source_folder": "projects/web-family-travel-tracker",
+  "status": "source_published",
+  "live_service_verified": false
 }
